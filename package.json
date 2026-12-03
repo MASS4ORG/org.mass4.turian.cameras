@@ -7,6 +7,13 @@
   "license": "MIT",
   "categories": ["turian:gameplay"],
   "keywords": ["camera"],
+  "presentation": {
+    "images": [
+      { "path": "cover.png", "caption": "Camera Rigs: Follow, orbit, free-fly and first-person cameras" },
+      { "path": "screenshot-1.png", "caption": "Example scene viewed through a camera rig with the brick enabled" },
+      { "path": "screenshot-2.png", "caption": "Same scene at a later frame" }
+    ]
+  },
   "roles": {
     "source": "Brick~/Source",
     "tests": "Brick~/Tests",

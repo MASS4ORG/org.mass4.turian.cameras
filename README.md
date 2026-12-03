@@ -2,6 +2,12 @@
 
 Follow, orbit, free-fly and first-person camera components for Turian scenes, distributed as source assemblies: the runtime assembly compiles with the project's scripts.
 
+## Screenshots
+
+![Example scene viewed through a camera rig with the brick enabled](Brick~/Presentation/screenshot-1.png)
+
+![Same scene at a later frame](Brick~/Presentation/screenshot-2.png)
+
 Licensed under MIT. See `package.json` for version and engine compatibility.
 
 ## Install
